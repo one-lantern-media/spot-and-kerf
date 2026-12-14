@@ -5,6 +5,7 @@
 .skf-g{padding:18px 20px;border-bottom:1px solid #D9D2C4;min-width:0}
 .skf-g:nth-child(odd){border-right:1px solid #D9D2C4}
 .skf-g:first-child{grid-column:1/-1;border-right:0}
+.skf-g:last-child{grid-column:1/-1;border-right:0}
 .skf-l{margin:0 0 10px;font:500 .72rem/1.4 "Spline Sans Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.05em;color:#5E5A52}
 .skf-o{display:flex;flex-wrap:wrap;gap:8px}
 .skf-b{min-height:44px;padding:10px 14px;border:1px solid #1C1B19;background:#fff;color:#1C1B19;font:600 .95rem/1.2 "Instrument Sans",system-ui,sans-serif;cursor:pointer;text-align:left;max-width:100%}
